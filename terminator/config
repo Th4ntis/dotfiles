@@ -1,14 +1,10 @@
 [global_config]
   window_state = maximise
-  suppress_multiple_term_dialog = True
+  ask_before_closing = never
 [keybindings]
   split_horiz = <Primary><Shift>q
   close_window = <Primary><Shift><Alt>F12
   edit_window_title = <Primary><Shift><Alt>w
-  ctrl+Left = none
-  ctrl+Right = none
-  ctrl+Up = none
-  ctrl+Down = none
 [profiles]
   [[default]]
     background_darkness = 0.8
@@ -30,4 +26,5 @@
     [[[child1]]]
       type = Terminal
       parent = window0
+      profile = default
 [plugins]
